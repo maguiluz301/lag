@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.output/
+.vercel/
+.tanstack/
+screenshots/
+artifacts/
+.grok/*
+!.grok/app-env.json
+*.log
+.node_modules.lock
