@@ -60,6 +60,7 @@ export const useStudio = create<State>()(
     }),
     {
       name: "lag-studio",
+      skipHydration: true,
       storage: {
         getItem: (name) => {
           const raw = storage.getItem(name);

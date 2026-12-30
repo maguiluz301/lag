@@ -94,6 +94,10 @@ export function Studio() {
   }
   toggleRef.current = toggle;
 
+  useEffect(() => {
+    void useStudio.persist.rehydrate();
+  }, []);
+
   function scrub(value: number) {
     playingRef.current = false;
     setPlaying(false);
@@ -247,6 +251,7 @@ export function Studio() {
               max={1000}
               value={Math.round(phase * 1000)}
               aria-label="Swing phase"
+              suppressHydrationWarning
               onChange={(e) => scrub(Number(e.target.value) / 1000)}
             />
           </div>
@@ -678,6 +683,7 @@ function Slider({
         step={step}
         value={value}
         aria-label={label}
+        suppressHydrationWarning
         onChange={(e) => onChange(Number(e.target.value))}
       />
       <span className="text-sm leading-snug text-faint">{hint}</span>

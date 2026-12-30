@@ -1,6 +1,8 @@
 import { useEffect, useRef } from "react";
 import type { BayInput } from "./bay-scene";
 
+const bayReady = import("./bay-scene");
+
 export function Bay({ get }: { get: () => BayInput }) {
   const ref = useRef<HTMLDivElement>(null);
   const getRef = useRef(get);
@@ -11,7 +13,7 @@ export function Bay({ get }: { get: () => BayInput }) {
     if (!el) return;
     let dead = false;
     let cleanup = () => {};
-    void import("./bay-scene").then((mod) => {
+    void bayReady.then((mod) => {
       if (dead || !ref.current) return;
       cleanup = mod.mountBay(ref.current, () => getRef.current());
     });
@@ -21,5 +23,9 @@ export function Bay({ get }: { get: () => BayInput }) {
     };
   }, []);
 
-  return <div ref={ref} className="bay-host" aria-label="Swing bay" />;
+  return (
+    <div ref={ref} className="bay-host" aria-label="Swing bay">
+      <canvas />
+    </div>
+  );
 }
