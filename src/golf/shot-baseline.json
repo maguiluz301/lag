@@ -1,0 +1,142 @@
+{
+  "note": "Teaching-model snapshot of derive() for every lesson and study. Not a launch-monitor measurement. Refresh only with npm run update:golf-baseline.",
+  "lessons": {
+    "impact": {
+      "faceDeg": 0.61952,
+      "pathDeg": 2.67904,
+      "attackDeg": -3.383602,
+      "clubSpeed": 77.609253,
+      "carryM": 165.013153,
+      "offlineM": -4.186928,
+      "shape": "Draw"
+    },
+    "grip": {
+      "faceDeg": 3.19952,
+      "pathDeg": 2.67904,
+      "attackDeg": -3.383602,
+      "clubSpeed": 77.609253,
+      "carryM": 163.992424,
+      "offlineM": 11.314527,
+      "shape": "Push"
+    },
+    "address": {
+      "faceDeg": 0.696784,
+      "pathDeg": 2.833567,
+      "attackDeg": -4.475719,
+      "clubSpeed": 77.609253,
+      "carryM": 163.826008,
+      "offlineM": -3.959948,
+      "shape": "Draw"
+    },
+    "turn": {
+      "faceDeg": 0.148869,
+      "pathDeg": -1.582261,
+      "attackDeg": -4.043652,
+      "clubSpeed": 72.898302,
+      "carryM": 146.015534,
+      "offlineM": 3.485996,
+      "shape": "Straight"
+    },
+    "lag": {
+      "faceDeg": -0.178035,
+      "pathDeg": -4.196069,
+      "attackDeg": -4.656574,
+      "clubSpeed": 66.497463,
+      "carryM": 115.17324,
+      "offlineM": 3.780402,
+      "shape": "Fade"
+    },
+    "facepath": {
+      "faceDeg": 0.0465,
+      "pathDeg": -7.646999,
+      "attackDeg": 1.209707,
+      "clubSpeed": 81.975995,
+      "carryM": 165.856111,
+      "offlineM": 40.792577,
+      "shape": "Slice"
+    },
+    "ground": {
+      "faceDeg": -1.407132,
+      "pathDeg": 3.225735,
+      "attackDeg": -2.867227,
+      "clubSpeed": 77.609253,
+      "carryM": 163.57452,
+      "offlineM": -18.189697,
+      "shape": "Draw"
+    },
+    "fit": {
+      "faceDeg": 0.61952,
+      "pathDeg": 2.67904,
+      "attackDeg": -3.383602,
+      "clubSpeed": 77.609253,
+      "carryM": 165.013153,
+      "offlineM": -4.186928,
+      "shape": "Draw"
+    }
+  },
+  "studies": {
+    "chain": {
+      "faceDeg": 0.61952,
+      "pathDeg": 2.67904,
+      "attackDeg": -3.383602,
+      "clubSpeed": 77.609253,
+      "carryM": 165.013153,
+      "offlineM": -4.186928,
+      "shape": "Draw"
+    },
+    "chain-driver": {
+      "faceDeg": -0.664779,
+      "pathDeg": 0.110443,
+      "attackDeg": 5.73688,
+      "clubSpeed": 97.346765,
+      "carryM": 187.830795,
+      "offlineM": -7.073466,
+      "shape": "Straight"
+    },
+    "slice": {
+      "faceDeg": 0.647314,
+      "pathDeg": -8.295373,
+      "attackDeg": 0.66191,
+      "clubSpeed": 80.755783,
+      "carryM": 157.55328,
+      "offlineM": 42.18314,
+      "shape": "Slice"
+    },
+    "hogan": {
+      "faceDeg": 0.416433,
+      "pathDeg": 3.637867,
+      "attackDeg": -0.674489,
+      "clubSpeed": 83.937136,
+      "carryM": 183.009479,
+      "offlineM": -17.849788,
+      "shape": "Hook"
+    },
+    "nicklaus": {
+      "faceDeg": -0.401249,
+      "pathDeg": -1.777498,
+      "attackDeg": 4.871442,
+      "clubSpeed": 95.520217,
+      "carryM": 201.407019,
+      "offlineM": 8.834982,
+      "shape": "Fade"
+    },
+    "late": {
+      "faceDeg": -0.519669,
+      "pathDeg": 1.205662,
+      "attackDeg": 5.669039,
+      "clubSpeed": 100.558058,
+      "carryM": 182.837366,
+      "offlineM": -11.733365,
+      "shape": "Draw"
+    },
+    "quiet": {
+      "faceDeg": -0.944045,
+      "pathDeg": 0.111909,
+      "attackDeg": 5.260075,
+      "clubSpeed": 93.43243,
+      "carryM": 165.780531,
+      "offlineM": -7.617434,
+      "shape": "Draw"
+    }
+  }
+}
